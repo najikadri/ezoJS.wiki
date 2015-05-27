@@ -13,4 +13,4 @@ eData in alpha can save eCSS Array into the local storage by JSON. Since eNode a
 ####More ezoJS node manipulation and animation
 ezoJS will have element animation and swapping , re-sizing, flipping, dragging, etc..
 ####Store data in local storage by eSQL
-eSQL will be ezoJS latest module. eSQL is a module that manages data just like SQL and save data and store them in local storage  and in the future eSQL will be used to save real data into files for servers.
+eSQL will be ezoJS latest module. eSQL is a new model that manages data just like SQL and save data and store them in local storage  and in the future eSQL will be used to save real data into files for servers.
